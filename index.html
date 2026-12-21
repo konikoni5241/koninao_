@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#00e5ff">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="肌タイプと8つの質問で、クレンジングから保湿までのスキンケア一式がわかる診断。個人情報の入力は不要で、回答は外部に送信されません。">
+  <title>あなた専用スキンケア一式診断</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="set.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div id="app">
+    <header class="bar">
+      <span class="logo-mark" aria-hidden="true">SET</span>
+      <p class="site-name">スキンケア一式診断</p>
+    </header>
+
+    <main id="main">
+      <noscript><p class="card">このサイトはJavaScriptを使います。ブラウザの設定でJavaScriptを有効にしてください。</p></noscript>
+
+      <!-- トップ(1画面) -->
+      <section id="start" class="screen hero" aria-labelledby="start-title">
+        <img class="hero-face" src="char-face.webp" width="294" height="320" alt="">
+        <p class="badge">🔒 親しい友達限定</p>
+        <h1 id="start-title" tabindex="-1">あなた専用の<em>スキンケア一式</em>診断</h1>
+
+        <form id="pick-form" novalidate>
+          <fieldset class="pick-set">
+            <legend><span class="step0">1</span>洗顔したあと、肌はどんな感じ?</legend>
+            <div id="base-grid" class="base-grid"></div>
+          </fieldset>
+          <fieldset class="pick-set">
+            <legend><span class="step0">2</span>新しいものでヒリヒリ・赤くなりやすい?</legend>
+            <div class="sens-row">
+              <label class="feel feel-sens"><input type="radio" name="sens" value="1"><span class="feel-face" aria-hidden="true">😣</span><strong>なりやすい</strong></label>
+              <label class="feel feel-sens"><input type="radio" name="sens" value="0"><span class="feel-face" aria-hidden="true">😎</span><strong>へいき</strong></label>
+            </div>
+          </fieldset>
+          <p id="pick-error" class="error" role="alert"></p>
+          <button type="submit" class="btn btn-primary btn-block" id="go-btn">質問にすすむ(全8問)</button>
+          <p class="hero-note"><a href="../index.html">肌タイプがわからん人は、先に肌タイプ診断へ →</a></p>
+        </form>
+      </section>
+
+      <!-- 質問(1問=1画面) -->
+      <section id="quiz" class="screen" hidden aria-label="質問">
+        <div class="q-top">
+          <p id="picked-chip" class="picked-chip"></p>
+          <p id="progress-text" class="progress-text" aria-live="polite"></p>
+        </div>
+        <div id="progress-bar" class="progress-track" role="progressbar" aria-label="診断の進み具合" aria-valuemin="0" aria-valuemax="8" aria-valuenow="1">
+          <div id="progress-fill" class="progress-fill"></div>
+        </div>
+        <div class="coach">
+          <img class="avatar" src="char-face.webp" width="294" height="320" alt="">
+          <p class="say" id="coach-say"></p>
+        </div>
+        <form id="quiz-form" novalidate>
+          <fieldset class="question" aria-describedby="q-hint q-error">
+            <legend id="q-legend" tabindex="-1"></legend>
+            <p id="q-hint" class="q-hint"></p>
+            <div id="q-options" class="options"></div>
+          </fieldset>
+          <p id="q-error" class="error" role="alert"></p>
+          <div class="nav">
+            <button type="button" class="btn btn-ghost" id="back-btn">戻る</button>
+            <button type="submit" class="btn btn-primary" id="next-btn">次へ</button>
+          </div>
+        </form>
+      </section>
+
+      <!-- 結果(1ページ=1画面) -->
+      <section id="result" class="screen" hidden aria-label="診断結果">
+        <div id="res-body" class="res-body" aria-live="polite"></div>
+        <nav class="res-nav" aria-label="ページ">
+          <button type="button" class="btn btn-ghost" id="res-prev">← まえ</button>
+          <p id="res-count" class="res-count"></p>
+          <button type="button" class="btn btn-primary" id="res-next">つぎ →</button>
+        </nav>
+        <ul id="res-dots" class="dots" aria-label="ページ一覧"></ul>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
