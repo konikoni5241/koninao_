@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#00e5ff">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="肌タイプと8つの質問で、クレンジングから保湿までのスキンケア一式がわかる診断。個人情報の入力は不要で、回答は外部に送信されません。">
+  <title>あなた専用スキンケア一式診断</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="set.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div id="app">
+    <header class="bar">
+      <span class="logo-mark" aria-hidden="true">SET</span>
+      <p class="site-name">スキンケア一式診断</p>
+    </header>
+
+    <main id="main">
+      <noscript><p class="card">このサイトはJavaScriptを使います。ブラウザの設定でJavaScriptを有効にしてください。</p></noscript>
+
+      <!-- 最初の画面(説明つき) -->
+      <div id="intro" class="screen landing">
+        <section class="hero intro" aria-labelledby="intro-title">
+          <p class="badge">親しい友達限定</p>
+          <p class="ticket-en" aria-hidden="true">YOUR SKINCARE SET</p>
+          <h1 id="intro-title" class="mega-title" tabindex="-1"><span class="t-pre">あなた専用の</span><em>スキンケア一式</em><span class="t-post">診断</span></h1>
+          <p class="hero-lead">肌タイプの結果と8つの質問で、<br>洗顔から保湿まで1セットで提案!</p>
+          <button type="button" class="btn btn-primary btn-block" data-go>診断を始める</button>
+          <p class="hero-note">全8問・約2分・無料。名前・メールの入力なし。</p>
+          <div class="hero-char">
+            <p class="say">ここからが本番やで!</p>
+            <img src="char.webp" width="581" height="760" alt="「関西人」と書かれたTシャツを着た、ヘッドバンドのキャラクター">
+          </div>
+        </section>
+
+        <section class="prev-box" aria-labelledby="h-prev">
+          <p class="prev-badge">先にここ!</p>
+          <h2 id="h-prev">まだ肌タイプ診断をしてない人は、こっち</h2>
+          <p>この診断は、肌タイプ診断の結果をもとに進むで。先に10問に答えて、結果をおぼえてから戻ってきてな。</p>
+          <a class="btn btn-prev btn-block" href="https://konikoni5241.github.io/koninao/">肌タイプ診断をする(約2分)</a>
+        </section>
+
+        <section class="block" aria-labelledby="h-know">
+          <p class="block-en" aria-hidden="true">WHAT YOU GET</p>
+          <h2 id="h-know" class="block-title">診断でわかること</h2>
+          <ul class="know-list">
+            <li><b aria-hidden="true">1</b>クレンジング</li>
+            <li><b aria-hidden="true">2</b>洗顔料</li>
+            <li><b aria-hidden="true">3</b>化粧水</li>
+            <li><b aria-hidden="true">4</b>乳液 or クリーム</li>
+            <li class="is-bonus"><b aria-hidden="true">+</b>おまけ:パック</li>
+            <li class="is-bonus"><b aria-hidden="true">+</b>おまけ:美容液</li>
+          </ul>
+          <p class="block-lead">おすすめの商品名・写真・値段の目安・かんたんな説明つき。使える期間と1日あたりの費用つき。予算は結果画面であとから変えられるで。パックと美容液は予算とは別に、肌に合わせて出るよ。</p>
+        </section>
+
+        <section class="block" aria-labelledby="h-step">
+          <p class="block-en" aria-hidden="true">3 STEPS</p>
+          <h2 id="h-step" class="block-title">かんたん3ステップ</h2>
+          <ol class="steps-row">
+            <li><span class="step-no" aria-hidden="true">01</span><strong>肌タイプの結果をえらぶ</strong><span>肌タイプ診断で出たタイプ。</span></li>
+            <li><span class="step-no" aria-hidden="true">02</span><strong>悩みと予算に答える</strong><span>全8問、ボタンを押すだけ。予算はあとから変えられる。</span></li>
+            <li><span class="step-no" aria-hidden="true">03</span><strong>一式がわかる</strong><span>商品・値段・1日の費用・使う順番が出る。</span></li>
+          </ol>
+        </section>
+
+        <section class="block" aria-labelledby="h-note">
+          <p class="block-en" aria-hidden="true">NOTICE</p>
+          <h2 id="h-note" class="block-title">はじめる前に</h2>
+          <ul class="notice-list">
+            <li>この診断は目安で、医療的な診断ではありません。</li>
+            <li>商品の紹介は選ぶときの参考で、効果を保証するものではありません。</li>
+            <li>初めて使うものは、腕の内側などで少し試してから顔に使ってな。</li>
+            <li>ニキビがひどい、痛い、跡が残りそう、肌トラブルが続く場合は皮膚科に相談してな。</li>
+            <li>値段は2026年12月ごろの目安(税込)。お店や時期で変わります。</li>
+            <li>名前・メールなどの入力はなく、回答は送信も保存もされません。</li>
+          </ul>
+        </section>
+
+        <section class="block" aria-labelledby="h-faq">
+          <p class="block-en" aria-hidden="true">FAQ</p>
+          <h2 id="h-faq" class="block-title">よくある質問</h2>
+          <div class="faq">
+            <details><summary>個人情報は必要?</summary><div class="faq-a"><img class="avatar" src="char-face.webp" width="294" height="320" alt=""><p>いらんで! 名前もメールも入力しない。回答はこの端末の外に送られず、保存もされへん。</p></div></details>
+            <details><summary>肌タイプがわからん</summary><div class="faq-a"><img class="avatar" src="char-face.webp" width="294" height="320" alt=""><p>先に「肌タイプ診断」をやってから戻ってきてな。上の「先にここ!」から行けるで。</p></div></details>
+            <details><summary>この商品を買わなアカン?</summary><div class="faq-a"><img class="avatar" src="char-face.webp" width="294" height="320" alt=""><p>そんなことないで。選ぶときの目安や。いまの肌に合うかは、使ってみて判断してな。</p></div></details>
+            <details><summary>韓国コスメは買いにくい?</summary><div class="faq-a"><img class="avatar" src="char-face.webp" width="294" height="320" alt=""><p>日本の店で売ってるものもあるけど、Qoo10など韓国から届く場合は送料が別にかかることがあるで。</p></div></details>
+          </div>
+        </section>
+
+        <section class="block cta">
+          <img class="avatar avatar-lg" src="char-face.webp" width="294" height="320" alt="">
+          <h2 class="block-title">さっそく診断してみよか!</h2>
+          <button type="button" class="btn btn-primary btn-block" data-go>診断を始める</button>
+        </section>
+      </div>
+
+      <!-- 肌タイプの結果をえらぶ -->
+      <section id="start" class="screen hero" hidden aria-labelledby="start-title">
+        <h1 id="start-title" tabindex="-1">肌タイプ診断の<em>結果をえらんでな</em></h1>
+
+        <form id="pick-form" novalidate>
+          <fieldset class="pick-set">
+            <legend><span class="step0">1</span>診断で出た肌タイプは?</legend>
+            <div id="base-grid" class="base-grid"></div>
+          </fieldset>
+          <fieldset class="pick-set">
+            <legend><span class="step0">2</span>結果に「敏感肌」も出てた?</legend>
+            <p class="pick-help">敏感肌だけが出た人は、「普通肌」をえらんで、こっちを「出てた」にしてな。</p>
+            <div class="sens-row">
+              <label class="feel feel-sens"><input type="radio" name="sens" value="1"><span class="feel-face" data-face="yes"></span><strong>出てた</strong></label>
+              <label class="feel feel-sens"><input type="radio" name="sens" value="0"><span class="feel-face" data-face="no"></span><strong>出てない</strong></label>
+            </div>
+          </fieldset>
+          <p id="pick-error" class="error" role="alert"></p>
+          <button type="submit" class="btn btn-primary btn-block" id="go-btn">質問にすすむ(全8問)</button>
+          <a class="btn btn-prev btn-block" href="https://konikoni5241.github.io/koninao/">まだ肌タイプ診断してない人はこちら</a>
+        </form>
+      </section>
+
+      <!-- 質問(1問=1画面) -->
+      <section id="quiz" class="screen" hidden aria-label="質問">
+        <div class="q-top">
+          <p id="picked-chip" class="picked-chip"></p>
+          <p id="progress-text" class="progress-text" aria-live="polite"></p>
+        </div>
+        <div id="progress-bar" class="progress-track" role="progressbar" aria-label="診断の進み具合" aria-valuemin="0" aria-valuemax="8" aria-valuenow="1">
+          <div id="progress-fill" class="progress-fill"></div>
+        </div>
+        <div class="coach">
+          <img class="avatar" src="char-face.webp" width="294" height="320" alt="">
+          <p class="say" id="coach-say"></p>
+        </div>
+        <form id="quiz-form" novalidate>
+          <fieldset class="question" aria-describedby="q-hint q-error">
+            <legend id="q-legend" tabindex="-1"></legend>
+            <p id="q-hint" class="q-hint"></p>
+            <div id="q-options" class="options"></div>
+          </fieldset>
+          <p id="q-error" class="error" role="alert"></p>
+          <div class="nav">
+            <button type="button" class="btn btn-ghost" id="back-btn">戻る</button>
+            <button type="submit" class="btn btn-primary" id="next-btn">次へ</button>
+          </div>
+        </form>
+      </section>
+
+      <!-- 結果(1ページ=1画面) -->
+      <section id="result" class="screen" hidden aria-label="診断結果">
+        <div id="res-body" class="res-body"></div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
